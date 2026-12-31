@@ -2,6 +2,10 @@
 
 Go package to provide a simple HTTP server-based interface for serving different machine-reabable representations (derivatives) of Who's On First documents.
 
+## Deprecation notice
+
+This package has been deprecated and will no longer be updated. Its functionality has been merged in to the [whosonfirst/go-whosonfirst/v5](https://github.com/whosonfirst/go-whosonfirst/blob/main/docs/SERVERS.md) package.
+
 ## Motivation
 
 This is basically the `/api` package extracted from the [whosonfirst/go-whosonfirst-spelunker-httpd](https://github.com/whosonfirst/go-whosonfirst-spelunker-httpd).
